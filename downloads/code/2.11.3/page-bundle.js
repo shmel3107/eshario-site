@@ -1,17 +1,17 @@
-// ESHArio page-bundle 2.11.0 892ca6cd5a0eb0def372e2c15f4cbc155bf34d5d 2026-11-19T14:59:30Z
+// ESHArio page-bundle 2.11.3 a63c43b92b57fe3b31c2505e7daacadc4f9af22a 2026-12-06T14:12:16Z
 (function(){'use strict';
 // Адрес: на чужой странице EA склейка молчит (контракт 1.1) и убирает за мостом штамп и ловушку прибора.
 if(!(function(h){return /^https:\/\/www\.ea\.com\/.*\/ultimate-team\/web-app.*/.test(h)})(String(globalThis.location&&globalThis.location.href))){(function(w,n){try{w.document.documentElement.removeAttribute("data-eshario-inject")}catch(e){}var k="__eshario",t=function(){try{var d=Object.getOwnPropertyDescriptor(w,k);if(d&&d.configurable===true&&d.enumerable===false&&typeof d.set==="function"){delete w[k];return}if(--n>0)w.setTimeout(t,50)}catch(e){}};try{w.setTimeout(t,50)}catch(e){}})(globalThis,20);return}
 // Атрибуты своего <script> читаются первой синхронной строкой: узел снимается сразу.
 const __eshario_tag=(function(s){return s&&typeof s.getAttribute==='function'?Object.freeze({loader:s.getAttribute("data-eshario-loader"),base:s.getAttribute("data-eshario-base"),token:s.getAttribute("data-eshario-token")}):null})(globalThis.document&&globalThis.document.currentScript);
 const __eshario_assets=Object.freeze({
-"eshario-asset:ui/theme.css":":root,\n:host {\n  --fx-accent: #3DD8FF;        /* акцент: наши кнопки, метки, значения */\n  --fx-accent-dim: #1B90B3;    /* приглушённый акцент, рамки */\n  --fx-on-accent: #062733;     /* текст на акцентной заливке */\n  --fx-accent-tint: rgba(61, 216, 255, .09); /* фон наших блоков */\n  --fx-ok: #00E07F;            /* успех (совпадает с языком EA) */\n  --fx-warn: #FFB454;          /* предупреждение (страж, замок) */\n  --fx-warn-ink: #2A1C05;      /* текст на янтарной заливке */\n  --fx-danger: #FF5470;        /* ошибка */\n  --fx-gold: #E8C35A;          /* монеты и звезда элиты */\n  --fx-surface: #131417;       /* фон наших окон/блоков */\n  --fx-surface-2: #1E2330;     /* фон вложенных элементов */\n  --fx-line: #24262C;          /* линии и рамки */\n  --fx-ink: #EEF1F7;           /* основной текст */\n  --fx-dim: #939DB4;           /* второстепенный текст */\n  --fx-surface-glass: rgba(19, 20, 23, .985); /* фон панели поверх вебапа */\n  --fx-surface-sunken: #0D0F13;               /* поля ввода и «колодцы» */\n  --fx-line-strong: #333743;                  /* рамка кнопки и поля */\n  --fx-ink-strong: #FFFFFF;                   /* фокус и максимальный контраст */\n  --fx-muted: #6D7589;                        /* выключенный текст */\n  --fx-overlay: rgba(0, 0, 0, .55);           /* затемнение под диалогом */\n  --fx-shadow: rgba(0, 0, 0, .34);            /* тень небольшого элемента */\n  --fx-shadow-strong: rgba(0, 0, 0, .48);     /* тень панели и диалога */\n  --fx-ok-tint: rgba(0, 224, 127, .10);       /* заливка сообщения об успехе */\n  --fx-warn-tint: rgba(255, 180, 84, .10);    /* заливка предупреждения */\n  --fx-warn-dim: #6B4E1E;                     /* рамка предупреждения */\n  --fx-danger-tint: rgba(255, 84, 112, .12);  /* заливка ошибки */\n  --fx-gold-tint: rgba(232, 195, 90, .22);    /* заливка хода докупки (OBJ-BUY-1) */\n  --fx-gold-faint: rgba(232, 195, 90, .25);   /* слабая фаза пульса рамки докупки */\n  --fx-price-shade: rgba(8, 12, 16, .92);     /* подложка цены по низу карты */\n  --fx-price-shade-0: rgba(8, 12, 16, 0);\n  --fx-flag-white: #FFFFFF;    /* белое поле обоих флагов */\n  --fx-flag-uk-blue: #012169;  /* синее поле британского флага */\n  --fx-flag-uk-red: #C8102E;   /* красный крест британского флага */\n  --fx-flag-ru-blue: #0039A6;  /* средняя полоса российского флага */\n  --fx-flag-ru-red: #D52B1E;   /* нижняя полоса российского флага */\n  --fx-holo-cyan: rgba(61, 216, 255, .75);    /* холодный край блика */\n  --fx-holo-shine: rgba(255, 255, 255, .9);   /* середина блика */\n  --fx-holo-violet: rgba(178, 128, 255, .75); /* фиолетовый перелив */\n  --fx-holo-rose: rgba(255, 128, 204, .6);    /* тёплый край блика */\n  --fx-gem-light: #54FDDE;  /* верхняя левая грань */\n  --fx-gem-mid: #3DA888;    /* нижняя правая грань */\n  --fx-gem-dark: #216751;   /* нижняя левая грань */\n  --fx-tier-bronze: #C78B5C;\n  --fx-tier-silver: #C9CFDB;\n  --fx-tier-gold: #E8C35A;\n  --fx-tier-elite: #B46CFF;       /* Элита фиолетовым кристаллом (герб лиги, лист TH-WINDOWS-2 10.11) */\n  --fx-tier-ink: #1A1405;\n}\n.fx-tt-panel {\n  box-sizing: border-box;\n  min-width: 0;\n  padding: 12px 14px;\n  border: 1px solid var(--fx-line-strong);\n  border-radius: 10px;\n  background: var(--fx-surface-2);\n}\n.fx-tt-h {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  height: 22px;\n  margin: 0 0 10px;\n  white-space: nowrap;\n}\n.fx-tt-h b { font-size: 15px; font-weight: 600; color: var(--fx-ink-strong); }\n.fx-tt-h i {\n  margin-left: auto;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  font-style: normal;\n  font-size: 11px;\n  letter-spacing: .3px;\n  text-transform: uppercase;\n  color: var(--fx-dim);\n}\n.fx-tt-key {\n  font-size: 10.5px;\n  line-height: 13px;\n  letter-spacing: .4px;\n  text-transform: uppercase;\n  color: var(--fx-dim);\n  white-space: nowrap;\n}\n.fx-tt-val {\n  font-size: 16px;\n  line-height: 20px;\n  font-weight: 800;\n  color: var(--fx-ink);\n  white-space: nowrap;\n  font-variant-numeric: tabular-nums;\n}\n.fx-site-icon { display: block; flex: none; overflow: hidden; opacity: .9; background: center / 100% 100% no-repeat; }\n.fx-site-icon:hover { opacity: 1; box-shadow: 0 0 0 1.5px var(--fx-accent); }\n.fx-site-icon.futgg { background-image: url(\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALYSURBVFhH7VhNSFRRGD1Jmpb571gqU9M4jjNg6mjQODPOaFoSEdSmokW0CIJoIRW0KlpEvxAEFVFGlhiIUu2LNhUEYmWQtKl9vUVtwhbNiW/ue/Xumxm1FjmLWZyZ9+79zr3nfve758JDMoIHyR4YyegSQeaOYAzJKOaYANmzREiAokGEGKmG6BKhJyXEyAv5jbwQJ/JCnMhtITFlMOw1/+MO85F3e79z0Pn4dq5A3jMKMfGkFTzlBvfWggMVYKQM7C4DY+Xgtkpwn0v1P201B5PJZcA4+D0CTgTB443g7hqw1+QL4uXg9irwQB143gO+DpnCNCEJ8HMY7KsAgcVDBv0pC0iAUyHQvzI9JhuWAbziVdn5I6QP3FObHrwYvGwDk3HQW5zetxCKC8Bv3WAyJkJiML6GVaM9qKsUHGoEL3jAyxvAcx7whBtsXaXHjfrBmVD6JLKNJ93gRQ94yQOeXQ8ebQBdhXrc247UQgzIz5sOvXPTanP/pagcxTrbCV71gtebwJs+8ONmcNin8w+tAbnFrAGpIRv/2UbFv9EE3vaBRtjKSBzGizZ9oMNrQfaDn7pAVxFYXWhiOVhfBDaXKPhKwIdB8FaTzr/nBzkAPg7auCbfvULnT9szkk3Ih069PRNGmsE7joyMiJCtatuc8U6YNZZ5a+SoSmp/RMCd1eCOKgV5TpTrsff94HiL3jbUAHJQ1Y7FTfFrwPZSPfZVuyUkS7Huqgav+cDJIPgoCE4GwNEAeKRejxsPgDOOhRQVqKwON6utE/5EALwbUILsse9DlhDz+IqB2QMWi3dqIHpL0vsWgtTNXNQqVtPQvoTB/sr04PlwrNE8XXFwOgS2/IWhSdZSRa0Zmu2IinWfzmLxg5Xgfhd4Zh34vG1hixendlr8wTrlS7NdmSzeuvQE811a9ovLurT+9dKz5swq5H8jL8SJvBAn8kKcyEUhOfJZIoKxXPhQ8wtZqcuzVb/HQAAAAABJRU5ErkJggg==\"); }\n.fx-site-icon.futbin { background-image: url(\"data:image/png;base64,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\"); }\nhtml[data-eshario-inject] body.with-fifa-header.futweb {\n  min-height: 0;\n}\n@media (max-height: 639.98px) {\n  html[data-eshario-inject] body.with-fifa-header.futweb .ut-tab-bar {\n    overflow-y: auto;\n    scrollbar-width: none;\n  }\n}\nhtml[data-eshario-backdrop=\"black-friday\"] {\n  --fx-bd-bf-art: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxOTIwIDEwODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J3hNaWRZTWlkIHNsaWNlJz48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9J2gnIGN4PScuNScgY3k9Jy41JyByPScuNSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjRThDMzVBJyBzdG9wLW9wYWNpdHk9Jy40NScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI0U4QzM1QScgc3RvcC1vcGFjaXR5PScwJy8+PC9yYWRpYWxHcmFkaWVudD4gPGxpbmVhckdyYWRpZW50IGlkPSdmJyB4MT0nMCcgeTE9JzAnIHgyPScwJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjMDcwNzA3Jy8+PHN0b3Agb2Zmc2V0PScxJyBzdG9wLWNvbG9yPScjMDcwNzA3JyBzdG9wLW9wYWNpdHk9JzAnLz48L2xpbmVhckdyYWRpZW50PiA8cmFkaWFsR3JhZGllbnQgaWQ9J2InIGN4PScuNScgY3k9Jy41JyByPScuNSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjRThDMzVBJyBzdG9wLW9wYWNpdHk9Jy4yMicvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI0U4QzM1QScgc3RvcC1vcGFjaXR5PScwJy8+PC9yYWRpYWxHcmFkaWVudD4gPGxpbmVhckdyYWRpZW50IGlkPSdyYicgeDE9JzAnIHkxPScwJyB4Mj0nMCcgeTI9JzEnPjxzdG9wIG9mZnNldD0nMCcgc3RvcC1jb2xvcj0nI0U4QzM1QScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI0I4ODYyQicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPiA8ZWxsaXBzZSBjeD0nOTYwJyBjeT0nNzAwJyByeD0nMTEwMCcgcnk9JzEyMCcgZmlsbD0ndXJsKCNoKScvPjxlbGxpcHNlIGN4PSc5NjAnIGN5PScxMTIwJyByeD0nMTI1MCcgcnk9JzI2MCcgZmlsbD0ndXJsKCNiKScvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nMTkyMCcgeTI9JzcwMCcgc3Ryb2tlPScjRkZFMjlBJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1vcGFjaXR5PScuNTUnLz4gPGxpbmUgeDE9Jy0yMDAnIHkxPSc1NjAnIHgyPScyMTAwJyB5Mj0nLTI2MCcgc3Ryb2tlPScjRThDMzVBJyBzdHJva2Utd2lkdGg9JzMwJyBzdHJva2Utb3BhY2l0eT0nMC4wNicvPjxsaW5lIHgxPSctMjAwJyB5MT0nNTYwJyB4Mj0nMjEwMCcgeTI9Jy0yNjAnIHN0cm9rZT0nI0U4QzM1QScgc3Ryb2tlLXdpZHRoPScxMCcgc3Ryb2tlLW9wYWNpdHk9JzAuMTQnLz48bGluZSB4MT0nLTIwMCcgeTE9JzU2MCcgeDI9JzIxMDAnIHkyPSctMjYwJyBzdHJva2U9JyNGRkUyOUEnIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2Utb3BhY2l0eT0nMC45Jy8+PGxpbmUgeDE9Jy0yMDAnIHkxPSc3NjAnIHgyPScyMTAwJyB5Mj0nLTYwJyBzdHJva2U9JyNFOEMzNUEnIHN0cm9rZS13aWR0aD0nMzAnIHN0cm9rZS1vcGFjaXR5PScwLjAzMycvPjxsaW5lIHgxPSctMjAwJyB5MT0nNzYwJyB4Mj0nMjEwMCcgeTI9Jy02MCcgc3Ryb2tlPScjRThDMzVBJyBzdHJva2Utd2lkdGg9JzEwJyBzdHJva2Utb3BhY2l0eT0nMC4wNzcnLz48bGluZSB4MT0nLTIwMCcgeTE9Jzc2MCcgeDI9JzIxMDAnIHkyPSctNjAnIHN0cm9rZT0nI0ZGRTI5QScgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1vcGFjaXR5PScwLjQ5NScvPiA8ZyB0cmFuc2Zvcm09J3JvdGF0ZSgtMy41IDk2MCAxOTYpJz4gPHJlY3QgeD0nLTMwMCcgeT0nMTY0JyB3aWR0aD0nMjUyMCcgaGVpZ2h0PSc2NCcgZmlsbD0ndXJsKCNyYiknIGZpbGwtb3BhY2l0eT0nMC4wMjEnLz48cmVjdCB4PSctMzAwJyB5PScxNjgnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzU2JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjAzNCcvPjxyZWN0IHg9Jy0zMDAnIHk9JzE3MScgd2lkdGg9JzI1MjAnIGhlaWdodD0nNTAnIGZpbGw9J3VybCgjcmIpJyBmaWxsLW9wYWNpdHk9JzAuMDUnLz48cmVjdCB4PSctMzAwJyB5PScxNzQnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzQ0JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjE3NicvPiA8dGV4dCB4PSctMjYwJyB5PScyMDUnIGZvbnQtZmFtaWx5PSdBcmlhbCBCbGFjaywgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9JzkwMCcgZm9udC1zaXplPScyNScgbGV0dGVyLXNwYWNpbmc9JzMnIGZpbGw9JyMwQjBBMDgnIGZpbGwtb3BhY2l0eT0nLjU1JyBzdHJva2U9JyNCODg2MkInIHN0cm9rZS1vcGFjaXR5PScuMjUnIHN0cm9rZS13aWR0aD0nMycgcGFpbnQtb3JkZXI9J3N0cm9rZScgeG1sOnNwYWNlPSdwcmVzZXJ2ZSc+QkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKI8L3RleHQ+IDwvZz4gPGcgdHJhbnNmb3JtPSdyb3RhdGUoMi41IDk2MCA5NjgpJz4gPHJlY3QgeD0nLTMwMCcgeT0nOTM2JyB3aWR0aD0nMjUyMCcgaGVpZ2h0PSc2NCcgZmlsbD0ndXJsKCNyYiknIGZpbGwtb3BhY2l0eT0nMC4wMjEnLz48cmVjdCB4PSctMzAwJyB5PSc5NDAnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzU2JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjAzNCcvPjxyZWN0IHg9Jy0zMDAnIHk9Jzk0Mycgd2lkdGg9JzI1MjAnIGhlaWdodD0nNTAnIGZpbGw9J3VybCgjcmIpJyBmaWxsLW9wYWNpdHk9JzAuMDUnLz48cmVjdCB4PSctMzAwJyB5PSc5NDYnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzQ0JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjE3NicvPiA8dGV4dCB4PSctMjYwJyB5PSc5NzcnIGZvbnQtZmFtaWx5PSdBcmlhbCBCbGFjaywgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9JzkwMCcgZm9udC1zaXplPScyNScgbGV0dGVyLXNwYWNpbmc9JzMnIGZpbGw9JyMwQjBBMDgnIGZpbGwtb3BhY2l0eT0nLjU1JyBzdHJva2U9JyNCODg2MkInIHN0cm9rZS1vcGFjaXR5PScuMjUnIHN0cm9rZS13aWR0aD0nMycgcGFpbnQtb3JkZXI9J3N0cm9rZScgeG1sOnNwYWNlPSdwcmVzZXJ2ZSc+QkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKI8L3RleHQ+IDwvZz4gPC9zdmc+\");\n  --fx-bd-bf-glow: rgba(232, 195, 90, .14);\n  --fx-bd-bf-top: #0c0b09;\n  --fx-bd-bf-mid: #080706;\n  --fx-bd-bf-low: #050504;\n  --fx-bd-bf-bar: #0c0b09;\n  --fx-bd-bf-thread: rgba(232, 195, 90, .45);\n  --fx-bd-bf-edge: rgba(232, 195, 90, .3);\n  --fx-bd-bf-tint: rgba(232, 195, 90, .07);\n  --fx-bd-bf-gold: #E8C35A;\n  --fx-bd-bf-gold-hi: #F2D27A;\n  --fx-bd-bf-gold-lo: #C9982F;\n  --fx-bd-bf-gold-dim: rgba(232, 195, 90, .55);\n  --fx-bd-bf-gold-glow: rgba(232, 195, 90, .45);\n  --fx-bd-bf-gold-ink: #1a1408;\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb,\nhtml[data-eshario-backdrop=\"black-friday\"] .landscape .ut-pack-animation-view,\nhtml[data-eshario-backdrop=\"black-friday\"] .landscape .ut-evolve-animation-view {\n  background: var(--fx-bd-bf-art) center / cover no-repeat,\n    radial-gradient(50% 45% at 92% 0%, var(--fx-bd-bf-glow), transparent 70%),\n    linear-gradient(180deg, var(--fx-bd-bf-top) 0%, var(--fx-bd-bf-mid) 60%, var(--fx-bd-bf-low) 100%);\n}\nhtml[data-eshario-backdrop=\"picture\"] {\n  --fx-bd-art-floor: #07080a;\n}\nhtml[data-eshario-backdrop=\"picture\"] body.landscape.futweb,\nhtml[data-eshario-backdrop=\"picture\"] .landscape .ut-pack-animation-view,\nhtml[data-eshario-backdrop=\"picture\"] .landscape .ut-evolve-animation-view {\n  background: var(--fx-bd-art, none) center / cover no-repeat, var(--fx-bd-art-floor);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb .ut-navigation-bar-view {\n  background-color: var(--fx-bd-bf-bar);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb .ut-navigation-bar-view[data-fut-head='1'] {\n  background-image: linear-gradient(var(--fx-bd-bf-thread), var(--fx-bd-bf-thread)),\n    linear-gradient(90deg, transparent 35%, var(--fx-bd-bf-tint));\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb .ut-tab-bar {\n  background-color: var(--fx-bd-bf-bar);\n  box-shadow: inset -1px 0 var(--fx-bd-bf-edge);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium'] {\n  background: linear-gradient(180deg, var(--fx-bd-bf-gold-hi), var(--fx-bd-bf-gold-lo));\n  border-color: var(--fx-bd-bf-gold);\n  box-shadow: 0 0 6px var(--fx-bd-bf-gold-glow);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium']:hover {\n  box-shadow: 0 0 9px var(--fx-bd-bf-gold-glow);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium'] .fx-hd-chip-plan-name,\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium'] .fx-hd-chip-until {\n  color: var(--fx-bd-bf-gold-ink);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-sig-tab {\n  color: var(--fx-bd-bf-gold);\n  background: var(--fx-bd-bf-bar);\n  border-color: var(--fx-bd-bf-gold-dim);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-sig-tab:hover,\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-sig-tab.on {\n  color: var(--fx-ink-strong);\n  border-color: var(--fx-bd-bf-gold);\n}\n",
+"eshario-asset:ui/theme.css":":root,\n:host {\n  --fx-accent: #3DD8FF;        /* акцент: наши кнопки, метки, значения */\n  --fx-accent-dim: #1B90B3;    /* приглушённый акцент, рамки */\n  --fx-on-accent: #062733;     /* текст на акцентной заливке */\n  --fx-accent-tint: rgba(61, 216, 255, .09); /* фон наших блоков */\n  --fx-ok: #00E07F;            /* успех (совпадает с языком EA) */\n  --fx-warn: #FFB454;          /* предупреждение (страж, замок) */\n  --fx-warn-ink: #2A1C05;      /* текст на янтарной заливке */\n  --fx-danger: #FF5470;        /* ошибка */\n  --fx-gold: #E8C35A;          /* монеты и звезда элиты */\n  --fx-surface: #131417;       /* фон наших окон/блоков */\n  --fx-surface-2: #1E2330;     /* фон вложенных элементов */\n  --fx-line: #24262C;          /* линии и рамки */\n  --fx-ink: #EEF1F7;           /* основной текст */\n  --fx-dim: #939DB4;           /* второстепенный текст */\n  --fx-surface-glass: rgba(19, 20, 23, .985); /* фон панели поверх вебапа */\n  --fx-surface-sunken: #0D0F13;               /* поля ввода и «колодцы» */\n  --fx-line-strong: #333743;                  /* рамка кнопки и поля */\n  --fx-ink-strong: #FFFFFF;                   /* фокус и максимальный контраст */\n  --fx-muted: #6D7589;                        /* выключенный текст */\n  --fx-overlay: rgba(0, 0, 0, .55);           /* затемнение под диалогом */\n  --fx-shadow: rgba(0, 0, 0, .34);            /* тень небольшого элемента */\n  --fx-shadow-strong: rgba(0, 0, 0, .48);     /* тень панели и диалога */\n  --fx-ok-tint: rgba(0, 224, 127, .10);       /* заливка сообщения об успехе */\n  --fx-warn-tint: rgba(255, 180, 84, .10);    /* заливка предупреждения */\n  --fx-warn-dim: #6B4E1E;                     /* рамка предупреждения */\n  --fx-danger-tint: rgba(255, 84, 112, .12);  /* заливка ошибки */\n  --fx-dim-on-light: #3B4252;\n  --fx-ok-on-light: #008A4E;\n  --fx-danger-on-light: #D6263F;\n  --fx-gold-tint: rgba(232, 195, 90, .22);    /* заливка хода докупки (OBJ-BUY-1) */\n  --fx-gold-faint: rgba(232, 195, 90, .25);   /* слабая фаза пульса рамки докупки */\n  --fx-price-shade: rgba(8, 12, 16, .92);     /* подложка цены по низу карты */\n  --fx-price-shade-0: rgba(8, 12, 16, 0);\n  --fx-flag-white: #FFFFFF;    /* белое поле обоих флагов */\n  --fx-flag-uk-blue: #012169;  /* синее поле британского флага */\n  --fx-flag-uk-red: #C8102E;   /* красный крест британского флага */\n  --fx-flag-ru-blue: #0039A6;  /* средняя полоса российского флага */\n  --fx-flag-ru-red: #D52B1E;   /* нижняя полоса российского флага */\n  --fx-holo-cyan: rgba(61, 216, 255, .75);    /* холодный край блика */\n  --fx-holo-shine: rgba(255, 255, 255, .9);   /* середина блика */\n  --fx-holo-violet: rgba(178, 128, 255, .75); /* фиолетовый перелив */\n  --fx-holo-rose: rgba(255, 128, 204, .6);    /* тёплый край блика */\n  --fx-gem-light: #54FDDE;  /* верхняя левая грань */\n  --fx-gem-mid: #3DA888;    /* нижняя правая грань */\n  --fx-gem-dark: #216751;   /* нижняя левая грань */\n  --fx-tier-bronze: #C78B5C;\n  --fx-tier-silver: #C9CFDB;\n  --fx-tier-gold: #E8C35A;\n  --fx-tier-elite: #B46CFF;       /* Элита фиолетовым кристаллом (герб лиги, лист TH-WINDOWS-2 10.11) */\n  --fx-tier-ink: #1A1405;\n  --fx-mr-page: #0B0C0E;          /* фон экранов и картинки */\n  --fx-mr-money-1: #19EC92;       /* трейд: светлый край */\n  --fx-mr-money-2: #00CB76;\n  --fx-mr-money-3: #00A560;\n  --fx-mr-money-ink: #03170C;     /* текст на зелёном */\n  --fx-mr-gold-1: #F6DE92;        /* карта месяца */\n  --fx-mr-gold-3: #C0932E;\n  --fx-mr-gold-ink: #2A1E04;\n  --fx-mr-sky-1: #63E3FF;         /* матчи */\n  --fx-mr-sky-2: #22B9E6;\n  --fx-mr-sky-3: #128FBD;\n  --fx-mr-paper-1: #F6F8FB;       /* решатель */\n  --fx-mr-paper-2: #CBD3E0;\n  --fx-mr-paper-ink: #12151C;\n  --fx-mr-board-1: #1A2331;       /* поле состава решателя */\n  --fx-mr-board-2: #0E1117;\n  --fx-mr-pack-1: #FFCB7D;        /* паки */\n  --fx-mr-pack-2: #F79E2E;\n  --fx-mr-pack-3: #DE7A14;\n  --fx-mr-pack-ink: #2A1C05;\n  --fx-mr-pack-soft: #F4DDB8;     /* подписи на тёмной плашке улова */\n  --fx-mr-catch-1: #33240A;       /* плитка «Лучший улов» */\n  --fx-mr-catch-2: #171104;\n  --fx-mr-league-bg: #15130D;     /* лига */\n  --fx-mr-div-1: #232A3B;         /* дивизион */\n  --fx-mr-div-2: #141823;\n}\n.fx-tt-panel {\n  box-sizing: border-box;\n  min-width: 0;\n  padding: 12px 14px;\n  border: 1px solid var(--fx-line-strong);\n  border-radius: 10px;\n  background: var(--fx-surface-2);\n}\n.fx-tt-h {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  height: 22px;\n  margin: 0 0 10px;\n  white-space: nowrap;\n}\n.fx-tt-h b { font-size: 15px; font-weight: 600; color: var(--fx-ink-strong); }\n.fx-tt-h i {\n  margin-left: auto;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  font-style: normal;\n  font-size: 11px;\n  letter-spacing: .3px;\n  text-transform: uppercase;\n  color: var(--fx-dim);\n}\n.fx-tt-key {\n  font-size: 10.5px;\n  line-height: 13px;\n  letter-spacing: .4px;\n  text-transform: uppercase;\n  color: var(--fx-dim);\n  white-space: nowrap;\n}\n.fx-tt-val {\n  font-size: 16px;\n  line-height: 20px;\n  font-weight: 800;\n  color: var(--fx-ink);\n  white-space: nowrap;\n  font-variant-numeric: tabular-nums;\n}\n.fx-site-icon { display: block; flex: none; overflow: hidden; opacity: .9; background: center / 100% 100% no-repeat; }\n.fx-site-icon:hover { opacity: 1; box-shadow: 0 0 0 1.5px var(--fx-accent); }\n.fx-site-icon.futgg { background-image: url(\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAALYSURBVFhH7VhNSFRRGD1Jmpb571gqU9M4jjNg6mjQODPOaFoSEdSmokW0CIJoIRW0KlpEvxAEFVFGlhiIUu2LNhUEYmWQtKl9vUVtwhbNiW/ue/Xumxm1FjmLWZyZ9+79zr3nfve758JDMoIHyR4YyegSQeaOYAzJKOaYANmzREiAokGEGKmG6BKhJyXEyAv5jbwQJ/JCnMhtITFlMOw1/+MO85F3e79z0Pn4dq5A3jMKMfGkFTzlBvfWggMVYKQM7C4DY+Xgtkpwn0v1P201B5PJZcA4+D0CTgTB443g7hqw1+QL4uXg9irwQB143gO+DpnCNCEJ8HMY7KsAgcVDBv0pC0iAUyHQvzI9JhuWAbziVdn5I6QP3FObHrwYvGwDk3HQW5zetxCKC8Bv3WAyJkJiML6GVaM9qKsUHGoEL3jAyxvAcx7whBtsXaXHjfrBmVD6JLKNJ93gRQ94yQOeXQ8ebQBdhXrc247UQgzIz5sOvXPTanP/pagcxTrbCV71gtebwJs+8ONmcNin8w+tAbnFrAGpIRv/2UbFv9EE3vaBRtjKSBzGizZ9oMNrQfaDn7pAVxFYXWhiOVhfBDaXKPhKwIdB8FaTzr/nBzkAPg7auCbfvULnT9szkk3Ih069PRNGmsE7joyMiJCtatuc8U6YNZZ5a+SoSmp/RMCd1eCOKgV5TpTrsff94HiL3jbUAHJQ1Y7FTfFrwPZSPfZVuyUkS7Huqgav+cDJIPgoCE4GwNEAeKRejxsPgDOOhRQVqKwON6utE/5EALwbUILsse9DlhDz+IqB2QMWi3dqIHpL0vsWgtTNXNQqVtPQvoTB/sr04PlwrNE8XXFwOgS2/IWhSdZSRa0Zmu2IinWfzmLxg5Xgfhd4Zh34vG1hixendlr8wTrlS7NdmSzeuvQE811a9ovLurT+9dKz5swq5H8jL8SJvBAn8kKcyEUhOfJZIoKxXPhQ8wtZqcuzVb/HQAAAAABJRU5ErkJggg==\"); }\n.fx-site-icon.futbin { background-image: url(\"data:image/png;base64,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\"); }\nhtml[data-eshario-inject] body.with-fifa-header.futweb {\n  min-height: 0;\n}\n@media (max-height: 639.98px) {\n  html[data-eshario-inject] body.with-fifa-header.futweb .ut-tab-bar {\n    overflow-y: auto;\n    scrollbar-width: none;\n  }\n}\nhtml[data-eshario-backdrop=\"black-friday\"] {\n  --fx-bd-bf-art: url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxOTIwIDEwODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J3hNaWRZTWlkIHNsaWNlJz48ZGVmcz48cmFkaWFsR3JhZGllbnQgaWQ9J2gnIGN4PScuNScgY3k9Jy41JyByPScuNSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjRThDMzVBJyBzdG9wLW9wYWNpdHk9Jy40NScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI0U4QzM1QScgc3RvcC1vcGFjaXR5PScwJy8+PC9yYWRpYWxHcmFkaWVudD4gPGxpbmVhckdyYWRpZW50IGlkPSdmJyB4MT0nMCcgeTE9JzAnIHgyPScwJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjMDcwNzA3Jy8+PHN0b3Agb2Zmc2V0PScxJyBzdG9wLWNvbG9yPScjMDcwNzA3JyBzdG9wLW9wYWNpdHk9JzAnLz48L2xpbmVhckdyYWRpZW50PiA8cmFkaWFsR3JhZGllbnQgaWQ9J2InIGN4PScuNScgY3k9Jy41JyByPScuNSc+PHN0b3Agb2Zmc2V0PScwJyBzdG9wLWNvbG9yPScjRThDMzVBJyBzdG9wLW9wYWNpdHk9Jy4yMicvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI0U4QzM1QScgc3RvcC1vcGFjaXR5PScwJy8+PC9yYWRpYWxHcmFkaWVudD4gPGxpbmVhckdyYWRpZW50IGlkPSdyYicgeDE9JzAnIHkxPScwJyB4Mj0nMCcgeTI9JzEnPjxzdG9wIG9mZnNldD0nMCcgc3RvcC1jb2xvcj0nI0U4QzM1QScvPjxzdG9wIG9mZnNldD0nMScgc3RvcC1jb2xvcj0nI0I4ODYyQicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPiA8ZWxsaXBzZSBjeD0nOTYwJyBjeT0nNzAwJyByeD0nMTEwMCcgcnk9JzEyMCcgZmlsbD0ndXJsKCNoKScvPjxlbGxpcHNlIGN4PSc5NjAnIGN5PScxMTIwJyByeD0nMTI1MCcgcnk9JzI2MCcgZmlsbD0ndXJsKCNiKScvPjxsaW5lIHgxPScwJyB5MT0nNzAwJyB4Mj0nMTkyMCcgeTI9JzcwMCcgc3Ryb2tlPScjRkZFMjlBJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1vcGFjaXR5PScuNTUnLz4gPGxpbmUgeDE9Jy0yMDAnIHkxPSc1NjAnIHgyPScyMTAwJyB5Mj0nLTI2MCcgc3Ryb2tlPScjRThDMzVBJyBzdHJva2Utd2lkdGg9JzMwJyBzdHJva2Utb3BhY2l0eT0nMC4wNicvPjxsaW5lIHgxPSctMjAwJyB5MT0nNTYwJyB4Mj0nMjEwMCcgeTI9Jy0yNjAnIHN0cm9rZT0nI0U4QzM1QScgc3Ryb2tlLXdpZHRoPScxMCcgc3Ryb2tlLW9wYWNpdHk9JzAuMTQnLz48bGluZSB4MT0nLTIwMCcgeTE9JzU2MCcgeDI9JzIxMDAnIHkyPSctMjYwJyBzdHJva2U9JyNGRkUyOUEnIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2Utb3BhY2l0eT0nMC45Jy8+PGxpbmUgeDE9Jy0yMDAnIHkxPSc3NjAnIHgyPScyMTAwJyB5Mj0nLTYwJyBzdHJva2U9JyNFOEMzNUEnIHN0cm9rZS13aWR0aD0nMzAnIHN0cm9rZS1vcGFjaXR5PScwLjAzMycvPjxsaW5lIHgxPSctMjAwJyB5MT0nNzYwJyB4Mj0nMjEwMCcgeTI9Jy02MCcgc3Ryb2tlPScjRThDMzVBJyBzdHJva2Utd2lkdGg9JzEwJyBzdHJva2Utb3BhY2l0eT0nMC4wNzcnLz48bGluZSB4MT0nLTIwMCcgeTE9Jzc2MCcgeDI9JzIxMDAnIHkyPSctNjAnIHN0cm9rZT0nI0ZGRTI5QScgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1vcGFjaXR5PScwLjQ5NScvPiA8ZyB0cmFuc2Zvcm09J3JvdGF0ZSgtMy41IDk2MCAxOTYpJz4gPHJlY3QgeD0nLTMwMCcgeT0nMTY0JyB3aWR0aD0nMjUyMCcgaGVpZ2h0PSc2NCcgZmlsbD0ndXJsKCNyYiknIGZpbGwtb3BhY2l0eT0nMC4wMjEnLz48cmVjdCB4PSctMzAwJyB5PScxNjgnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzU2JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjAzNCcvPjxyZWN0IHg9Jy0zMDAnIHk9JzE3MScgd2lkdGg9JzI1MjAnIGhlaWdodD0nNTAnIGZpbGw9J3VybCgjcmIpJyBmaWxsLW9wYWNpdHk9JzAuMDUnLz48cmVjdCB4PSctMzAwJyB5PScxNzQnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzQ0JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjE3NicvPiA8dGV4dCB4PSctMjYwJyB5PScyMDUnIGZvbnQtZmFtaWx5PSdBcmlhbCBCbGFjaywgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9JzkwMCcgZm9udC1zaXplPScyNScgbGV0dGVyLXNwYWNpbmc9JzMnIGZpbGw9JyMwQjBBMDgnIGZpbGwtb3BhY2l0eT0nLjU1JyBzdHJva2U9JyNCODg2MkInIHN0cm9rZS1vcGFjaXR5PScuMjUnIHN0cm9rZS13aWR0aD0nMycgcGFpbnQtb3JkZXI9J3N0cm9rZScgeG1sOnNwYWNlPSdwcmVzZXJ2ZSc+QkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKI8L3RleHQ+IDwvZz4gPGcgdHJhbnNmb3JtPSdyb3RhdGUoMi41IDk2MCA5NjgpJz4gPHJlY3QgeD0nLTMwMCcgeT0nOTM2JyB3aWR0aD0nMjUyMCcgaGVpZ2h0PSc2NCcgZmlsbD0ndXJsKCNyYiknIGZpbGwtb3BhY2l0eT0nMC4wMjEnLz48cmVjdCB4PSctMzAwJyB5PSc5NDAnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzU2JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjAzNCcvPjxyZWN0IHg9Jy0zMDAnIHk9Jzk0Mycgd2lkdGg9JzI1MjAnIGhlaWdodD0nNTAnIGZpbGw9J3VybCgjcmIpJyBmaWxsLW9wYWNpdHk9JzAuMDUnLz48cmVjdCB4PSctMzAwJyB5PSc5NDYnIHdpZHRoPScyNTIwJyBoZWlnaHQ9JzQ0JyBmaWxsPSd1cmwoI3JiKScgZmlsbC1vcGFjaXR5PScwLjE3NicvPiA8dGV4dCB4PSctMjYwJyB5PSc5NzcnIGZvbnQtZmFtaWx5PSdBcmlhbCBCbGFjaywgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9JzkwMCcgZm9udC1zaXplPScyNScgbGV0dGVyLXNwYWNpbmc9JzMnIGZpbGw9JyMwQjBBMDgnIGZpbGwtb3BhY2l0eT0nLjU1JyBzdHJva2U9JyNCODg2MkInIHN0cm9rZS1vcGFjaXR5PScuMjUnIHN0cm9rZS13aWR0aD0nMycgcGFpbnQtb3JkZXI9J3N0cm9rZScgeG1sOnNwYWNlPSdwcmVzZXJ2ZSc+QkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKIgQkxBQ0sgRlJJREFZIOKAoiBCTEFDSyBGUklEQVkg4oCiIEJMQUNLIEZSSURBWSDigKI8L3RleHQ+IDwvZz4gPC9zdmc+\");\n  --fx-bd-bf-glow: rgba(232, 195, 90, .14);\n  --fx-bd-bf-top: #0c0b09;\n  --fx-bd-bf-mid: #080706;\n  --fx-bd-bf-low: #050504;\n  --fx-bd-bf-bar: #0c0b09;\n  --fx-bd-bf-thread: rgba(232, 195, 90, .45);\n  --fx-bd-bf-edge: rgba(232, 195, 90, .3);\n  --fx-bd-bf-tint: rgba(232, 195, 90, .07);\n  --fx-bd-bf-gold: #E8C35A;\n  --fx-bd-bf-gold-hi: #F2D27A;\n  --fx-bd-bf-gold-lo: #C9982F;\n  --fx-bd-bf-gold-dim: rgba(232, 195, 90, .55);\n  --fx-bd-bf-gold-glow: rgba(232, 195, 90, .45);\n  --fx-bd-bf-gold-ink: #1a1408;\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb,\nhtml[data-eshario-backdrop=\"black-friday\"] .landscape .ut-pack-animation-view,\nhtml[data-eshario-backdrop=\"black-friday\"] .landscape .ut-evolve-animation-view {\n  background: var(--fx-bd-bf-art) center / cover no-repeat,\n    radial-gradient(50% 45% at 92% 0%, var(--fx-bd-bf-glow), transparent 70%),\n    linear-gradient(180deg, var(--fx-bd-bf-top) 0%, var(--fx-bd-bf-mid) 60%, var(--fx-bd-bf-low) 100%);\n}\nhtml[data-eshario-backdrop=\"picture\"] {\n  --fx-bd-art-floor: #07080a;\n}\nhtml[data-eshario-backdrop=\"picture\"] body.landscape.futweb,\nhtml[data-eshario-backdrop=\"picture\"] .landscape .ut-pack-animation-view,\nhtml[data-eshario-backdrop=\"picture\"] .landscape .ut-evolve-animation-view {\n  background: var(--fx-bd-art, none) center / cover no-repeat, var(--fx-bd-art-floor);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb .ut-navigation-bar-view {\n  background-color: var(--fx-bd-bf-bar);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb .ut-navigation-bar-view[data-fut-head='1'] {\n  background-image: linear-gradient(var(--fx-bd-bf-thread), var(--fx-bd-bf-thread)),\n    linear-gradient(90deg, transparent 35%, var(--fx-bd-bf-tint));\n}\nhtml[data-eshario-backdrop=\"black-friday\"] body.landscape.futweb .ut-tab-bar {\n  background-color: var(--fx-bd-bf-bar);\n  box-shadow: inset -1px 0 var(--fx-bd-bf-edge);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium'] {\n  background: linear-gradient(180deg, var(--fx-bd-bf-gold-hi), var(--fx-bd-bf-gold-lo));\n  border-color: var(--fx-bd-bf-gold);\n  box-shadow: 0 0 6px var(--fx-bd-bf-gold-glow);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium']:hover {\n  box-shadow: 0 0 9px var(--fx-bd-bf-gold-glow);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium'] .fx-hd-chip-plan-name,\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-hd-chip-plan[data-fut-head-plan='premium'] .fx-hd-chip-until {\n  color: var(--fx-bd-bf-gold-ink);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-sig-tab {\n  color: var(--fx-bd-bf-gold);\n  background: var(--fx-bd-bf-bar);\n  border-color: var(--fx-bd-bf-gold-dim);\n}\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-sig-tab:hover,\nhtml[data-eshario-backdrop=\"black-friday\"] .fx-sig-tab.on {\n  color: var(--fx-ink-strong);\n  border-color: var(--fx-bd-bf-gold);\n}\n",
 "eshario-asset:ui/shell.css":".fx-shell-cell{position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:2147483000;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);padding:8px 12px;box-sizing:border-box;border:1px solid var(--fx-accent-dim);border-radius:8px;background:var(--fx-surface);color:var(--fx-ink);font:500 14px/1.3 system-ui,sans-serif}\n.fx-shell-text{flex:0 1 auto}\n.fx-shell-button{flex:0 0 auto;padding:6px 12px;border:0;border-radius:6px;background:var(--fx-accent);color:var(--fx-on-accent);font:inherit;font-weight:600;cursor:pointer}\n"});
-const __ESB_x=[],__ESB_g=[],__ESB_r=[];for(let i=0;i<454;i++)__ESB_x.push(Object.create(null));
+const __ESB_x=[],__ESB_g=[],__ESB_r=[];for(let i=0;i<494;i++)__ESB_x.push(Object.create(null));
 const __ESB_d=(o,m)=>{for(const k of Object.keys(m))Object.defineProperty(o,k,{enumerable:true,get:m[k]})};
 const __ESB_t=(j,k,v)=>{try{return __ESB_x[j][k]}catch(e){return v}};
 let __ESB_on=false,__ESB_ids=null;
-const __eshario_paid=Object.freeze({version:"2.11.0",file:"page-paid-25c436a613b89bf2.bin",sha256:"25c436a613b89bf2b005cefd7016be67f4a01d08b89b58b193ba90f2b66378a7",bytes:2191867,docked:()=>__ESB_on,get:(rel)=>__ESB_on&&__ESB_ids&&rel in __ESB_ids?__ESB_x[__ESB_ids[rel]]:null,attach(piece){if(__ESB_on)return false;const p=piece({x:__ESB_x,g:__ESB_g,r:__ESB_r,d:__ESB_d,t:__ESB_t});__ESB_ids=p.ids;const it={};for(const i of p.order){const g=__ESB_g[i].call(void 0);it[i]=g;g.next()}__ESB_on=true;const c=[...__ESB_c,...p.ring],a=new Set(p.async),ring=()=>{for(const j of c)__ESB_r[j]()},run=(k)=>{for(;k<p.order.length;k++){ring();const i=p.order[k],r=it[i].next();if(a.has(i))return r.then(()=>run(k+1))}ring();return true};return run(0)}});
+const __eshario_paid=Object.freeze({version:"2.11.3",file:"page-paid-0e80bec0c15849a3.bin",sha256:"0e80bec0c15849a380e1e351fffbd9a92432aacc9e26dec7fb44132a1cbfb8fb",bytes:2440743,docked:()=>__ESB_on,get:(rel)=>__ESB_on&&__ESB_ids&&rel in __ESB_ids?__ESB_x[__ESB_ids[rel]]:null,attach(piece){if(__ESB_on)return false;const p=piece({x:__ESB_x,g:__ESB_g,r:__ESB_r,d:__ESB_d,t:__ESB_t});__ESB_ids=p.ids;const it={};for(const i of p.order){const g=__ESB_g[i].call(void 0);it[i]=g;g.next()}__ESB_on=true;const c=[...__ESB_c,...p.ring],a=new Set(p.async),ring=()=>{for(const j of c)__ESB_r[j]()},run=(k)=>{for(;k<p.order.length;k++){ring();const i=p.order[k],r=it[i].next();if(a.has(i))return r.then(()=>run(k+1))}ring();return true};return run(0)}});
 // src/bridge/protocol.js
 __ESB_g[0]=function*(){__ESB_d(__ESB_x[0],{CHANNEL:()=>CHANNEL,FROM_CONTENT:()=>FROM_CONTENT,FROM_PAGE:()=>FROM_PAGE,KIND_EVENT:()=>KIND_EVENT,isResponse:()=>isResponse,makeRequest:()=>makeRequest,signingText:()=>signingText});yield;
 const CHANNEL='fut-companion'
@@ -244,12 +244,15 @@ __ESB_g[6]=function*(){__ESB_d(__ESB_x[6],{ACCOUNT_OPEN:()=>ACCOUNT_OPEN,createA
 ;
 const ACCOUNT_STATUS='account.status'
 const ACCOUNT_OPEN='account.open'
-const ACCOUNT_BUILD='ACC9'
+const ACCOUNT_BUILD='ACC10'
 const ACCOUNT_CACHE_MS=604800000
 const ACCOUNT_CLOCK_SKEW_MS=300000
 const ACCOUNT_REASONS=Object.freeze(['pending','not-configured','signed-out','inactive','network','unauthorized','invalid-entitlement','clock','bridge'])
 const HOLD_MS=3_600_000
 const HOLD_CLOCK_SLACK_MS=2_000
+const ACCOUNT_WORKER_WAIT_MS=5_000
+const ACCOUNT_BRIDGE_EXTRA_MS=2_000
+const ACCOUNT_BRIDGE_WAIT_MS=ACCOUNT_WORKER_WAIT_MS+ACCOUNT_BRIDGE_EXTRA_MS
 const SILENT_RE=/^bridge timeout:|context invalidated/i
 const silentError=(err)=>SILENT_RE.test(String(err?.message??err))
 const silentAnswer=(raw)=>raw!==null&&typeof raw==='object'&&raw.ok===false&&!Object.hasOwn(raw,'configured')
@@ -284,12 +287,16 @@ if(versions.length===0||versions.length>PAID_KEYS_MAX)return null
 for(const version of versions)if(!PAID_VERSION_RE.test(version)||typeof raw[version]!=='string'||!PAID_KEY_RE.test(raw[version]))return null
 return raw}
 const PARTNER_CODE_RE=/^[a-z0-9_-]{2,32}$/i
+const nextOf=(raw)=>{if(!raw||typeof raw!=='object'||Array.isArray(raw)||!Number.isSafeInteger(raw.at)||raw.at<=0)return null
+const pct=table(raw.pct)
+return pct===null?null:{at:raw.at,pct}}
 function partnerOf(payload){const raw=payload?.partner
 if(!raw||typeof raw!=='object'||Array.isArray(raw))return null
 if(typeof raw.code!=='string'||!PARTNER_CODE_RE.test(raw.code)||!count(raw.clients)||!count(raw.earned))return null
 const pct=table(raw.pct)
 if(pct===null)return null
-return{code:raw.code,clients:raw.clients,earned:raw.earned,pct}}
+const next=nextOf(raw.next)
+return{code:raw.code,clients:raw.clients,earned:raw.earned,pct,...(next?{next}:{})}}
 const noAnswer=(known)=>fail('network',known)
 function createAccountProvider(deps){const bridge=deps?.bridge,clock=deps?.clock
 if(!bridge||typeof bridge.request!=='function')throw new Error('account: мост недоступен')
@@ -318,7 +325,7 @@ const silence=()=>{if(live()){holding=true
 return state()}
 bridgeFail()
 return state()}
-const inactive=(account)=>{drop(fail('inactive',true))
+const inactive=(account,reason='inactive')=>{drop(fail(reason,true))
 current.authenticated=true
 current.account={hint:account.hint}
 return state()}
@@ -342,11 +349,14 @@ if(!account||typeof account.id!=='string'||account.id===''||typeof account.hint!
 ||!parsed.ok||parsed.payload?.v!==1||parsed.payload?.sub!==account.id
 ||parsed.payload?.quota?.total!==quota.total||parsed.payload?.quota?.remaining!==quota.remaining){return drop(fail('invalid-entitlement',true))}
 const verified=await verifyLicenseKey(raw.entitlement,{now:clock.now(),subtle:deps.subtle,keys:deps.keys??ACCOUNT_KEYS})
-if(!verified.ok){if(verified.reason==='expired')return inactive(account)
-return drop(fail('invalid-entitlement',true))}
 const issued=parsed.payload?.iat
+const clockOff=()=>{if(raw.cached===true||!Number.isSafeInteger(issued))return false
+const lag=clock.now()-issued
+return!(lag<ACCOUNT_CACHE_MS)||lag<-ACCOUNT_CLOCK_SKEW_MS}
+if(!verified.ok){if(verified.reason==='expired')return inactive(account,clockOff()?'clock':'inactive')
+return drop(fail('invalid-entitlement',true))}
 const age=clock.now()-issued
-if(!Number.isSafeInteger(issued)||!(age<ACCOUNT_CACHE_MS))return drop(fail('invalid-entitlement',true))
+if(!Number.isSafeInteger(issued)||!(age<ACCOUNT_CACHE_MS))return drop(fail(clockOff()?'clock':'invalid-entitlement',true))
 if(age<-ACCOUNT_CLOCK_SKEW_MS)return drop(fail('clock',true))
 until=Math.min(verified.exp,issued+ACCOUNT_CACHE_MS)
 current={mode:'account',configured:true,authenticated:true,unlocked:true,exp:verified.exp,reason:null,cached:raw.cached===true,account:{hint:account.hint},quota:{total:quota.total,remaining:quota.remaining},friend:friendOf(parsed.payload),partner:partnerOf(parsed.payload)}
@@ -355,7 +365,7 @@ keysNow=ckOf(parsed.payload)
 proofNow=raw.entitlement
 return state()}
 const refresh=()=>{if(inFlight)return inFlight
-inFlight=Promise.resolve().then(()=>bridge.request(ACCOUNT_STATUS)).then(apply,(err)=>{if(silentError(err))return silence()
+inFlight=Promise.resolve().then(()=>bridge.request(ACCOUNT_STATUS,undefined,{timeoutMs:ACCOUNT_BRIDGE_WAIT_MS})).then(apply,(err)=>{if(silentError(err))return silence()
 drop(noAnswer(current.configured))
 return state()}).finally(()=>{inFlight=null})
 return inFlight}
@@ -367,7 +377,7 @@ return false}
 if(now>seen)seen=now
 return true}
 const state=()=>{const open=live()
-return{build:ACCOUNT_BUILD,mode:current.mode,configured:current.configured,authenticated:current.authenticated,unlocked:open,exp:current.exp,reason:current.reason,cached:current.cached,account:current.account?{...current.account}:null,quota:current.quota?{...current.quota}:null,friend:current.friend?{...current.friend,pct:{...current.friend.pct},gift:{...current.friend.gift}}:null,partner:current.partner?{...current.partner,pct:{...current.partner.pct}}:null}}
+return{build:ACCOUNT_BUILD,mode:current.mode,configured:current.configured,authenticated:current.authenticated,unlocked:open,exp:current.exp,reason:current.reason,cached:current.cached,account:current.account?{...current.account}:null,quota:current.quota?{...current.quota}:null,friend:current.friend?{...current.friend,pct:{...current.friend.pct},gift:{...current.friend.gift}}:null,partner:current.partner?{...current.partner,pct:{...current.partner.pct},...(current.partner.next?{next:{at:current.partner.next.at,pct:{...current.partner.next.pct}}}:{})}:null}}
 return{getPlan:()=>live()?PREMIUM:FREE,state,refresh,
 seat:()=>(live()&&seatNow!==null?{...seatNow}:null),
 paidKey:(version)=>(live()&&keysNow!==null&&Object.hasOwn(keysNow,version)?keysNow[version]:null),
@@ -422,20 +432,46 @@ if(box&&typeof box==='object'&&typeof box.accountDoor!=='function')box.accountDo
 
 };
 // src/features/api-door.js
-__ESB_g[8]=function*(){__ESB_d(__ESB_x[8],{API_NETWORK_REASONS:()=>API_NETWORK_REASONS,API_ORIGINS:()=>API_ORIGINS,apiDoor:()=>apiDoor,apiOrigin:()=>apiOrigin,apiUrl:()=>apiUrl,noteApiAnswer:()=>noteApiAnswer});yield;
+__ESB_g[8]=function*(){__ESB_d(__ESB_x[8],{API_NETWORK_REASONS:()=>API_NETWORK_REASONS,API_ORIGINS:()=>API_ORIGINS,API_PROBE_MS:()=>API_PROBE_MS,API_PROBE_PHONE_MS:()=>API_PROBE_PHONE_MS,apiDoor:()=>apiDoor,apiDoorServes:()=>apiDoorServes,apiOrigin:()=>apiOrigin,apiUrl:()=>apiUrl,noteApiAnswer:()=>noteApiAnswer,useApiProbe:()=>useApiProbe});yield;
 const API_ORIGINS=Object.freeze(['https://api.eshario.com','https://api.eshario.app'])
 const API_DOOR_HOLD_MS=10*60_000
 const API_NETWORK_REASONS=Object.freeze(['network','timeout'])
 const API_DOWN_CODES=Object.freeze([502,503,504])
 const API_DOWN_STRIKES=3
 const API_DOWN_WINDOW_MS=60_000
+const API_PROBE_PATH='/v1/health'
+const API_PROBE_MS=3_000
+const API_PROBE_PHONE_MS=5_000
+const API_PROBE_GAP_MS=30_000
+const API_BACK_GAP_MS=60_000
+const API_BLIND_FAILS=2
+const API_BLIND_WINDOW_MS=30_000
+const API_FIRST_ONLY=Object.freeze([
+Object.freeze({at:/^\/v1\/code\/[^/]+\/[^/]+$/,sample:'/v1/code/2.12.0/paid.js',what:'файл кода: кусок ПК и файл загрузчика',way:'статика eshario.com и eshario.app, подпись та же'}),
+Object.freeze({at:/^\/v1\/cards\/[0-9]{2}\/locked$/,sample:'/v1/cards/27/locked',what:'запертая база карт',way:'витрина prices.eshario.com и статика files.eshario.com первыми'}),
+Object.freeze({at:/^\/v1\/gallery\/fc[0-9]{2}(\/locked)?$/,sample:'/v1/gallery/fc27',what:'каталог Галереи и его запертый файл',way:'витрина prices.eshario.com и статика files.eshario.com первыми'}),
+Object.freeze({at:/^\/v1\/prices\/file(\/|$)/,sample:'/v1/prices/file/27/ps5',what:'файл цен',way:'своё зеркало prices.eshario.com, первым'}),
+Object.freeze({at:/^\/v1\/prices-silent(\/|$)/,sample:'/v1/prices-silent/sheet',what:'прибор листа «сервер молчит»',way:'двери нет нарочно, отказ и нужен'}),
+Object.freeze({at:/^\/v1\/packs\/word$/,sample:'/v1/packs/word',what:'слово выгодных паков EA (PACK-EA-PAGE-1)',way:'двери на витрине пока нет, на запасном имени страница молчит, этажа шторки и слова на плитке нет'})])
+function apiFirstOnly(path){const bare=typeof path==='string'?path.split('?')[0]:''
+return API_FIRST_ONLY.some((one)=>one.at.test(bare))}
+const isAnswer=(answer)=>answer!==null&&typeof answer==='object'&&answer.ok===true&&Number.isSafeInteger(answer.value?.status)&&answer.value.status>0
+const netWord=(answer)=>answer!==null&&typeof answer==='object'&&answer.ok!==true&&typeof answer.reason==='string'&&API_NETWORK_REASONS.includes(answer.reason)?answer.reason:null
+const pathOf=(url)=>{try{return new URL(url).pathname}catch{return ''}}
 function createApiDoor(deps={}){const now=typeof deps.now==='function'?deps.now:()=>Date.now()
+let probe=typeof deps.probe==='function'?deps.probe:null
+let probeMs=Number.isSafeInteger(deps.probeMs)&&deps.probeMs>=1_000?deps.probeMs:API_PROBE_MS
 let origin=API_ORIGINS[0]
 let switchedAt=null
 let until=null
 let failures=0
 let strikes=[]
 let why=null
+let probing=false
+let probedAt=null
+let probes=0
+let said=null
+let blind=[]
 const settle=()=>{if(until!==null&&now()>=until){origin=API_ORIGINS[0]
 until=null}
 return origin}
@@ -444,7 +480,12 @@ origin=to
 switchedAt=at
 until=at+API_DOOR_HOLD_MS
 why=cause
-strikes=[]}
+strikes=[]
+blind=[]}
+const back=()=>{origin=API_ORIGINS[0]
+until=null
+strikes=[]
+blind=[]}
 const strikesOf=(name,at)=>strikes.filter((one)=>one.name===name&&at-one.at<API_DOWN_WINDOW_MS)
 const http=(url,status)=>{const current=settle()
 if(!url.startsWith(`${current}/`))return
@@ -453,27 +494,49 @@ return}
 const at=now()
 strikes=[...strikesOf(current,at),{name:current,at}]
 if(strikes.length>=API_DOWN_STRIKES)hold(current===API_ORIGINS[0]?API_ORIGINS[1]:API_ORIGINS[0],'5xx')}
-return{origin:settle,
+const awayByNet=()=>settle()===API_ORIGINS[1]&&why==='network'
+const ask=(then)=>{if(probe===null||probing)return
+probing=true
+probedAt=now()
+probes+=1
+let pending
+try{pending=Promise.resolve(probe(`${API_ORIGINS[0]}${API_PROBE_PATH}`,probeMs))}catch{pending=Promise.resolve(null)}
+pending.then((answer)=>answer,()=>null).then((answer)=>{probing=false
+said=isAnswer(answer)?'alive':netWord(answer)!==null?'dead':'unknown'
+then(said,isAnswer(answer)?answer.value.status:0)})}
+const suspect=(url)=>{if(probe===null){const at=now()
+blind=[...blind.filter((one)=>at-one.at<API_BLIND_WINDOW_MS),{path:pathOf(url),at}]
+if(new Set(blind.map((one)=>one.path)).size>=API_BLIND_FAILS)hold(API_ORIGINS[1],'network')
+return}
+if(probedAt!==null&&now()-probedAt<API_PROBE_GAP_MS)return
+ask((word)=>{if(word==='dead'&&settle()===API_ORIGINS[0])hold(API_ORIGINS[1],'network')})}
+const backProbe=()=>{if(!awayByNet()||probing)return
+if(probedAt!==null&&now()-probedAt<API_BACK_GAP_MS)return
+ask((word,code)=>{if(word==='alive'&&!API_DOWN_CODES.includes(code)&&awayByNet())back()})}
+return{origin(){settle()
+backProbe()
+return origin},
 note(url,answer){if(typeof url!=='string'||!API_ORIGINS.some((one)=>url.startsWith(`${one}/`)))return answer
-if(answer!==null&&typeof answer==='object'&&answer.ok===true&&Number.isSafeInteger(answer.value?.status)&&answer.value.status>0){http(url,answer.value.status)
+if(isAnswer(answer)){const status=answer.value.status
+if(url.startsWith(`${API_ORIGINS[0]}/`)&&awayByNet()&&!API_DOWN_CODES.includes(status)){back()
 return answer}
-const reason=answer!==null&&typeof answer==='object'&&answer.ok!==true&&typeof answer.reason==='string'?answer.reason:null
-if(reason===null||!API_NETWORK_REASONS.includes(reason))return answer
+http(url,status)
+return answer}
+if(netWord(answer)===null)return answer
 failures+=1
-if(url.startsWith(`${API_ORIGINS[0]}/`)&&settle()===API_ORIGINS[0]){const at=now()
-origin=API_ORIGINS[1]
-switchedAt=at
-until=at+API_DOOR_HOLD_MS
-why='network'
-strikes=[]}
+if(url.startsWith(`${API_ORIGINS[0]}/`)&&settle()===API_ORIGINS[0])suspect(url)
 return answer},
+useProbe(next,ms){probe=typeof next==='function'?next:null
+if(Number.isSafeInteger(ms)&&ms>=1_000)probeMs=ms},
 rf(){hold(API_ORIGINS[1],'sheet')},
 view(){settle()
 const at=now()
-return{origin,switchedAt,until,failures,strikes:strikesOf(origin,at).length,why}}}}
+return{origin,switchedAt,until,failures,strikes:strikesOf(origin,at).length,why,probes,probing,probe:said}}}}
 let door=createApiDoor()
 function apiOrigin(){return door.origin()}
-function apiUrl(path){return `${door.origin()}${path}`}
+function apiUrl(path){return apiFirstOnly(path)?`${API_ORIGINS[0]}${path}`:`${door.origin()}${path}`}
+function apiDoorServes(path){return !apiFirstOnly(path)||door.origin()===API_ORIGINS[0]}
+function useApiProbe(probe,ms){door.useProbe(probe,ms)}
 function noteApiAnswer(url,answer){return door.note(url,answer)}
 function apiDoor(opts){if(opts?.rf===true)door.rf()
 return door.view()}
@@ -482,8 +545,20 @@ door=next
 return prev}
 
 };
+// src/features/api-door-probe.js
+__ESB_g[9]=function*(){__ESB_d(__ESB_x[9],{apiProbeMs:()=>apiProbeMs,apiProbeOf:()=>apiProbeOf});yield;const{API_PROBE_MS,API_PROBE_PHONE_MS}=__ESB_x[8];
+;
+const API_PROBE_SLACK_MS=2_000
+function apiProbeOf(request){if(typeof request!=='function')return null
+return(url,ms)=>request('door',{name:'net.fetch',args:{url,method:'GET',headers:{},timeoutMs:ms,cache:'no-store'}},{timeoutMs:ms+API_PROBE_SLACK_MS})}
+const PHONE_NET_ATTR='data-eshario-net-patience-ms'
+function apiProbeMs(win){let raw=null
+try{raw=win?.document?.documentElement?.getAttribute?.(PHONE_NET_ATTR)??null}catch{raw=null}
+return typeof raw==='string'&&/^\d{1,9}$/.test(raw.trim())&&Number(raw.trim())>0?API_PROBE_PHONE_MS:API_PROBE_MS}
+
+};
 // src/features/day-sign.js
-__ESB_g[9]=function*(){__ESB_d(__ESB_x[9],{createDaySign:()=>createDaySign});yield;
+__ESB_g[10]=function*(){__ESB_d(__ESB_x[10],{createDaySign:()=>createDaySign});yield;
 const DAY_SIGN_KEY='eshario.daysign'
 const DAY_SIGN_PATH='/v1/day-sign'
 const HEX16=/^[0-9a-f]{16}$/
@@ -531,7 +606,7 @@ probe(){return{...stats,day:read().day??null,ea:0}}}}
 
 };
 // src/adapter/trade-access.js
-__ESB_g[10]=function*(){__ESB_d(__ESB_x[10],{TRADE_ACCESS:()=>TRADE_ACCESS,readTradeAccess:()=>readTradeAccess});yield;
+__ESB_g[11]=function*(){__ESB_d(__ESB_x[11],{TRADE_ACCESS:()=>TRADE_ACCESS,readTradeAccess:()=>readTradeAccess});yield;
 const TRADE_ACCESS=Object.freeze({NONE:0,BANNED:1,ALLOWED:2,CONSOLE_ONLY:3,UNAVAILABLE:4,MAINTENANCE:100})
 const levelOf=(win,name)=>{const value=win?.TradeAccessLevel?.[name]
 return Number.isFinite(value)?value:TRADE_ACCESS[name]}
@@ -547,7 +622,7 @@ return{known:true,allowed,consoleOnly:allowed===false&&level!==null&&level===lev
 
 };
 // src/i18n/detect.js
-__ESB_g[11]=function*(){__ESB_d(__ESB_x[11],{DEFAULT_LOCALE:()=>DEFAULT_LOCALE,SUPPORTED_LOCALES:()=>SUPPORTED_LOCALES,chooseLocale:()=>chooseLocale,currentTimeZone:()=>currentTimeZone});yield;
+__ESB_g[12]=function*(){__ESB_d(__ESB_x[12],{DEFAULT_LOCALE:()=>DEFAULT_LOCALE,SUPPORTED_LOCALES:()=>SUPPORTED_LOCALES,chooseLocale:()=>chooseLocale,currentTimeZone:()=>currentTimeZone});yield;
 const SUPPORTED_LOCALES=Object.freeze(['en','ru'])
 const DEFAULT_LOCALE='en'
 const RUSSIAN_TIME_ZONES=Object.freeze([
@@ -575,13 +650,17 @@ return detectLocale(preferences,timeZone)}
 
 };
 // src/i18n/dict.shell.js
-__ESB_g[12]=function*(){__ESB_d(__ESB_x[12],{shellEn:()=>shellEn,shellRu:()=>shellRu});yield;
+__ESB_g[13]=function*(){__ESB_d(__ESB_x[13],{shellEn:()=>shellEn,shellRu:()=>shellRu});yield;
 const shellEn=Object.freeze({
 'shell.subscribe':'ESHArio works by subscription. Sign in or subscribe in the account window',
 'shell.openAccount':'Open account',
 'shell.paidMissing':'Paid part did not load, press to refresh',
 'shell.refresh':'Refresh',
 'shell.twoCopies':'Two copies of ESHArio are installed. Turn one off in chrome://extensions and reload the page',
+'shell.bridgeSilent':'Extension not answering, checking again',
+'shell.serverSilent':'ESHArio server did not answer, checking again',
+'shell.clockWrong':'Your computer date or time is wrong, turn on automatic time',
+'shell.checkNow':'Check now',
 })
 const shellRu=Object.freeze({
 'shell.subscribe':'ESHArio работает по подписке. Войди или оформи её в окне аккаунта',
@@ -589,11 +668,15 @@ const shellRu=Object.freeze({
 'shell.paidMissing':'Платная часть не загрузилась, нажми обновить',
 'shell.refresh':'Обновить',
 'shell.twoCopies':'Установлены две копии ESHArio. Выключи одну в chrome://extensions и перезагрузи страницу',
+'shell.bridgeSilent':'Расширение не ответило, проверяем снова',
+'shell.serverSilent':'Сервер ESHArio не ответил, проверяем снова',
+'shell.clockWrong':'Дата или время на компьютере сбиты, включи автоматическое время',
+'shell.checkNow':'Проверить сейчас',
 })
 
 };
 // src/page/paid-dock.js
-__ESB_g[13]=function*(){__ESB_d(__ESB_x[13],{PAID_BRIDGE_EXTRA_MS:()=>PAID_BRIDGE_EXTRA_MS,createPaidDock:()=>createPaidDock});yield;const{API_NETWORK_REASONS,API_ORIGINS,apiOrigin,apiUrl,noteApiAnswer}=__ESB_x[8];
+__ESB_g[14]=function*(){__ESB_d(__ESB_x[14],{PAID_BRIDGE_EXTRA_MS:()=>PAID_BRIDGE_EXTRA_MS,createPaidDock:()=>createPaidDock});yield;const{API_NETWORK_REASONS,API_ORIGINS,apiDoorServes,apiOrigin,apiUrl,noteApiAnswer}=__ESB_x[8];
 ;
 const PAID_DOCK_BUILD='KPL1-2'
 const PAID_KEY_DOOR_MARK='KPL1-1'
@@ -669,7 +752,7 @@ if(seen===paid.sha256)return{bytes,base64:kept.base64,from:'cache'}
 reject('cache-sha',seen.slice(0,8))}}
 await door('store.remove',{key:PAID_CACHE_KEY}).catch(()=>null)
 return null}
-const sources=()=>[{url:apiUrl(`/v1/code/${paid.version}/${paid.file}`),from:'api',timeoutMs:PAID_API_MS},
+const sources=()=>[...(apiDoorServes(`/v1/code/${paid.version}/${paid.file}`)?[{url:apiUrl(`/v1/code/${paid.version}/${paid.file}`),from:'api',timeoutMs:PAID_API_MS}]:[]),
 ...PAID_STATICS.map((origin)=>({url:`${origin}/downloads/code/${paid.version}/${paid.file}`,from:'static',timeoutMs:PAID_STATIC_MS}))]
 const fromNet=async({url,from,timeoutMs})=>{const answer=await deps.request('door',{name:'net.fetch',args:{url,as:'base64',timeoutMs}},{timeoutMs:timeoutMs+PAID_BRIDGE_EXTRA_MS}).catch(()=>null)
 if(from==='api')noteApiAnswer(url,answer)
@@ -771,7 +854,7 @@ key:keyed,keyFrom,door:doorWord,doorOrigin,source,ms,rejects:[...rejects]})}}
 
 };
 // src/page/shell.js
-__ESB_g[14]=function*(){yield;const{createBridgeClient,checkBridge}=__ESB_x[2];const{isResponse}=__ESB_x[0];const{createAccountProvider}=__ESB_x[6];const{PREMIUM}=__ESB_x[3];const{openAccountDoor,watchAccountDoor}=__ESB_x[7];const{apiUrl,noteApiAnswer}=__ESB_x[8];const{createDaySign}=__ESB_x[9];const{readTradeAccess}=__ESB_x[10];const{chooseLocale,currentTimeZone}=__ESB_x[11];const{shellEn,shellRu}=__ESB_x[12];const{createPaidDock,PAID_BRIDGE_EXTRA_MS}=__ESB_x[13];
+__ESB_g[15]=function*(){yield;const{createBridgeClient,checkBridge}=__ESB_x[2];const{isResponse}=__ESB_x[0];const{createAccountProvider}=__ESB_x[6];const{PREMIUM}=__ESB_x[3];const{openAccountDoor,watchAccountDoor}=__ESB_x[7];const{apiUrl,noteApiAnswer,useApiProbe}=__ESB_x[8];const{apiProbeMs,apiProbeOf}=__ESB_x[9];const{createDaySign}=__ESB_x[10];const{readTradeAccess}=__ESB_x[11];const{chooseLocale,currentTimeZone}=__ESB_x[12];const{shellEn,shellRu}=__ESB_x[13];const{createPaidDock,PAID_BRIDGE_EXTRA_MS}=__ESB_x[14];
 ;
 ;
 ;
@@ -783,10 +866,14 @@ __ESB_g[14]=function*(){yield;const{createBridgeClient,checkBridge}=__ESB_x[2];c
 ;
 ;
 ;
-const SHELL_BUILD='KPL1-S1'
+;
+const SHELL_BUILD='KPL1-S2'
 const SHELL_MARK='data-fut-shell'
 const SHELL_FOCUS_MS=5_000
 const SHELL_RETRY_MS=60_000
+const SHELL_BRIDGE_RETRY_MS=10_000
+const LOCKED_WORDS=Object.freeze({bridge:'shell.bridgeSilent',network:'shell.serverSilent',clock:'shell.clockWrong'})
+const SILENT_REASONS=Object.freeze(['bridge','network'])
 const SIGN_FIRST_MS=30_000
 const SIGN_EVERY_MS=30*60_000
 const SUMMARY_KEY='collectSummary'
@@ -811,7 +898,7 @@ if(n>=2)twins=true})
 return{both:()=>twins&&refused,view:()=>({twins,refused}),
 async check(request){if(!twins||refused)return
 try{await request('door',{name:'store.get',args:{key:SHELL_TWIN_KEY}})}catch{/* ответ не нужен: важен второй ответ в окне */}}}}
-function createShellCell({doc,say,onAccount,onRefresh}){let node=null
+function createShellCell({doc,say,onAccount,onRefresh,onCheck}){let node=null
 const styles=[]
 const mount=()=>{if(node!==null)return node
 for(const key of [THEME_CSS,SHELL_CSS]){const style=doc.createElement('style')
@@ -835,9 +922,10 @@ if(kind===next)return
 kind=next
 cell.setAttribute(SHELL_MARK,next)
 const[text,button]=cell.children
-text.textContent=say(next==='twins'?'shell.twoCopies':next==='failed'?'shell.paidMissing':'shell.subscribe')
-button.textContent=say(next==='subscribe'?'shell.openAccount':'shell.refresh')
-button.onclick=next==='subscribe'?onAccount:onRefresh}
+const word=Object.hasOwn(LOCKED_WORDS,next)?LOCKED_WORDS[next]:null
+text.textContent=say(next==='twins'?'shell.twoCopies':next==='failed'?'shell.paidMissing':word??'shell.subscribe')
+button.textContent=say(next==='subscribe'?'shell.openAccount':word!==null?'shell.checkNow':'shell.refresh')
+button.onclick=next==='subscribe'?onAccount:word!==null?onCheck:onRefresh}
 return{show,kind:()=>kind,
 hide(){node?.remove()
 for(const style of styles.splice(0))style.remove()
@@ -862,22 +950,29 @@ let done=false
 let forced=false
 let retryArmed=false
 let askedAt=-Infinity
-const made=createShellCell({doc:win.document,say:deps.say,onAccount:()=>{void open()},onRefresh:()=>win.location.reload()})
+let earlyUsed=false
+const made=createShellCell({doc:win.document,say:deps.say,onAccount:()=>{void open()},onRefresh:()=>win.location.reload(),onCheck:()=>fromFocus()})
 const cell={...made,show:(next)=>made.show(deps.twins?.both?.()===true?'twins':next)}
 const armRetry=()=>{if(retryArmed||done)return
 retryArmed=true
 setTimer(()=>{retryArmed=false
 void ask()},SHELL_RETRY_MS)}
+const locked=()=>{const reason=account.state?.()?.reason
+if(!SILENT_REASONS.includes(reason)){earlyUsed=false
+return Object.hasOwn(LOCKED_WORDS,reason)?reason:'subscribe'}
+if(!earlyUsed&&!done){earlyUsed=true
+setTimer(()=>{void ask()},SHELL_BRIDGE_RETRY_MS)}
+return reason}
 const decide=async()=>{if(done||busy)return
 busy=true
 try{await deps.twins?.check?.((method,params)=>deps.bridge.request(method,params))
-if(!forced&&account.getPlan()!==PREMIUM){cell.show('subscribe')
+if(!forced&&account.getPlan()!==PREMIUM){cell.show(locked())
 return}
 carryInstrument(win,state)
 if(await dock.attach()){done=true
 cell.hide()
 return}
-cell.show(!forced&&account.getPlan()!==PREMIUM?'subscribe':'failed')
+cell.show(!forced&&account.getPlan()!==PREMIUM?locked():'failed')
 armRetry()}catch(err){note(`shell decide: ${err?.message??err}`)
 cell.show('failed')
 armRetry()}finally{busy=false}}
@@ -904,6 +999,7 @@ function startShell(win){const state={bridge:'unknown',version:null,panel:'shell
 publishInstrument(win,state)
 const note=noteOf(state)
 const bridge=createBridgeClient(win,{prefix:SHELL_BRIDGE_PREFIX})
+useApiProbe(apiProbeOf((method,params,opts)=>bridge.request(method,params,opts)),apiProbeMs(win))
 const clock={now:()=>Date.now()}
 const account=createAccountProvider({bridge,clock})
 const dock=createPaidDock({request:(method,params,opts)=>bridge.request(method,params,opts),paidKey:(version)=>account.paidKey(version),
@@ -938,7 +1034,7 @@ if(bundled())void startShell(window)
 
 };
 // Запуск: шаг первый всем модулям (геттеры, подъём функций), потом тела по порядку браузера.
-const __ESB_o=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],__ESB_a=new Set([]),__ESB_c=[];
+const __ESB_o=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],__ESB_a=new Set([]),__ESB_c=[];
 const __ESB_it=[];for(const i of __ESB_o){const g=__ESB_g[i].call(void 0);__ESB_it[i]=g;g.next()}
 const __ESB_ring=()=>{for(const j of __ESB_c)__ESB_r[j]()};
 const __ESB_run=(k)=>{for(;k<__ESB_o.length;k++){__ESB_ring();const i=__ESB_o[k],r=__ESB_it[i].next();if(__ESB_a.has(i))return r.then(()=>__ESB_run(k+1))}__ESB_ring()};

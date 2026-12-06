@@ -1,0 +1,14 @@
+{
+  "version": "2.11.3",
+  "commit": "a63c43b92b57fe3b31c2505e7daacadc4f9af22a",
+  "builtAt": "2026-12-06T14:18:40Z",
+  "bytes": 76402,
+  "sha256": "594a0051cfe2efe3634ef1799d0663d1fede31f50d61d8e2361472f4c03f1ac9",
+  "minLoader": "2.2.0",
+  "paid": {
+    "file": "page-paid-0e80bec0c15849a3.bin",
+    "sha256": "0e80bec0c15849a380e1e351fffbd9a92432aacc9e26dec7fb44132a1cbfb8fb",
+    "bytes": 2440743
+  },
+  "keyDoor": 1
+}
