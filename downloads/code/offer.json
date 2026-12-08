@@ -1,10 +1,10 @@
 {
-  "version": "2.11.4",
-  "sha256": "adbac5507fdd00e15909689e6543936d157cad623ea7f01875f7123d700b0608",
-  "bytes": 76402,
-  "sig": "g1D8hV4IvzqzvECNOpa8ghLtOr6DBfmYeNdxpl43J3IW/Dpsh4Kd0aalV2hwJUwp0br7Jm5Dsc1sFJHZFo4u7Q==",
+  "version": "2.11.5",
+  "sha256": "aaad3ee9ba38f2d29bf3d8b2d582b2cc7164b9fe0c0a07ea3964aaafc333d6a5",
+  "bytes": 77724,
+  "sig": "5C2UaD+3F2N9m8yKDGS/HpnLTpgbIvZqrYMOYNh7qNdeV4DhFz6t7PI+Ovltst0/R+Oksw6LGgwpomVBcxIjXA==",
   "minLoader": "2.2.0",
-  "url": "https://eshario.com/downloads/code/2.11.4/page-bundle.js",
+  "url": "https://eshario.com/downloads/code/2.11.5/page-bundle.js",
   "config": {
     "backdrop": {
       "name": "black-friday",
