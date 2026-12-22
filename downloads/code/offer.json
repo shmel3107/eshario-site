@@ -1,15 +1,14 @@
 {
-  "version": "2.12.0",
-  "sha256": "4783e7a8559a463c27857f724185bbbb54c720a0dab3185216dff2a294656b49",
-  "bytes": 170596,
-  "sig": "csJy+Cz2q5bAb4kMmgwT3TwlDV6fw+p4lulxuHoR8KjCngYEtzuoRoSIezwmf8G8lFQROK9yDLAh1SXh6BcM3A==",
+  "version": "2.12.1",
+  "sha256": "3b64160a6ce9bb2815bf48a6eabe0a9d8ebbfc58eaef84448d8a27e596499c6c",
+  "bytes": 170948,
+  "sig": "l9tFAbVvE6fb1hCRf0F/DJJ3Aq7HEOjxptxOBSrwWq2vCL8/8FML4TH9EB+d03Oysr4MZQZHKE/n82NLaVFyDg==",
   "minLoader": "2.2.0",
-  "url": "https://eshario.com/downloads/code/2.12.0/page-bundle.js",
+  "url": "https://eshario.com/downloads/code/2.12.1/page-bundle.js",
   "config": {
     "backdrop": {
-      "name": "black-friday",
-      "from": "2026-11-19",
-      "to": "2026-11-30"
+      "name": "new-year",
+      "to": "2027-01-14"
     }
   }
 }
