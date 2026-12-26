@@ -1,10 +1,10 @@
 {
-  "version": "2.12.2",
-  "sha256": "36f6922ed1074aec8ac6950c3f4d95f7f360acdab282f4a42b3c29b16968b5e9",
-  "bytes": 172437,
-  "sig": "lISziSJlfVr0mDoJ3F4EH1/gBvzqGV72dIyL8tZiIrjui2T6b1ZoIMeW44eiPr/5gLdx9yivAlGs+1nflzcTEA==",
+  "version": "2.12.3",
+  "sha256": "ee2ad51c705a8e10620df3aee80087147ecc75f0891ad29328592089761b6766",
+  "bytes": 174497,
+  "sig": "KEHbbwyo2EjzHBqJpJD/Hv2BZfwtcwzxeEKuE4Rb6HZynGGxW2wSgC9mn/Zx+AnTg0AeeZ6VpYhc9me1hAVd7A==",
   "minLoader": "2.2.0",
-  "url": "https://eshario.com/downloads/code/2.12.2/page-bundle.js",
+  "url": "https://eshario.com/downloads/code/2.12.3/page-bundle.js",
   "config": {
     "backdrop": {
       "name": "new-year",
