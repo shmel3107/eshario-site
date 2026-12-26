@@ -1,0 +1,15 @@
+{
+  "version": "2.7.100",
+  "commit": "550fa7364f436e9530d30ae3ff934fc0319a3ef0",
+  "builtAt": "2026-12-26T14:19:32Z",
+  "bytes": 171775,
+  "sha256": "2de0f0b10265c621042bd9fa7ad6d200120f55e94e135402edbcbd58b33785f0",
+  "minLoader": "2.2.0",
+  "paid": {
+    "file": "page-paid-fbead8c34a76c9c4.bin",
+    "sha256": "fbead8c34a76c9c445677c1ec04b645bb2dd3add49b70c60f931c6d9ea6f9b90",
+    "bytes": 3262346
+  },
+  "keyDoor": 1,
+  "kind": "phone"
+}
