@@ -29,8 +29,8 @@
 <p class="ord-no" id="ord-no" hidden>Order <b id="ord-id"></b></p>
 <p class="pw-msg say-calm" id="ord-wait" hidden>Waiting for the payment partner to confirm the payment. It usually takes less than a minute.</p>
 <p class="pw-msg say-calm" id="ord-slow" hidden>The confirmation has not arrived yet. If money was taken, access comes by email as soon as the partner confirms the payment. No email after an hour: write to support with the order number.</p>
-<div class="pw-done" id="ord-paid" hidden><p class="pw-ok"><b>Payment received.</b> The email was sent to <b class="ord-hint"></b>. If it is not in your inbox, check the spam folder.</p><p class="note">Next: install the extension and sign in with the email and the password from the letter. <a href="../../en/install/">Install</a></p></div>
-<div class="pw-done" id="ord-late" hidden><p class="pw-ok"><b>Payment received.</b> The email is delayed. If it has not arrived in 10 minutes, write to support with the order number.</p><p class="note">Next: install the extension and sign in with the email and the password from the letter. <a href="../../en/install/">Install</a></p></div>
+<div class="pw-done" id="ord-paid" hidden><p class="pw-ok"><b>Payment received.</b> The email was sent to <b class="ord-hint"></b>. If it is not in your inbox, check the spam folder.</p><p class="note">Next: install the extension and sign in with your email and the ESHArio password you set from the link in the letter. <a href="../../en/install/">Install</a></p></div>
+<div class="pw-done" id="ord-late" hidden><p class="pw-ok"><b>Payment received.</b> The email is delayed. If it has not arrived in 10 minutes, write to support with the order number.</p><p class="note">Next: install the extension and sign in with your email and the ESHArio password you set from the link in the letter. <a href="../../en/install/">Install</a></p></div>
 <div id="ord-failed" hidden><p class="pw-msg">The payment did not go through. No money was taken, you can try again.</p><p class="cta"><a class="btn btn-main" href="../../en/buy/">Back to the buy page</a></p></div>
 <p class="pw-msg say-calm" id="ord-refunded" hidden>A refund has been issued for this order.</p>
 <div class="pw-done" id="ord-landing" hidden><p class="pw-ok"><b>Thank you!</b> If the payment went through, the email with your access is already on its way. Not there in 10 minutes? Write to support: <a href="mailto:support@eshario.com">support@eshario.com</a></p></div>
@@ -106,8 +106,12 @@
   document.getElementById('ord-id').textContent=id;
   document.getElementById('ord-no').hidden=false;
   var started=Date.now();
+  var timer=0;
+  var told=false;
+  var plan=function(ms){window.clearTimeout(timer);timer=window.setTimeout(ask,ms)};
   var again=function(){
-    if(Date.now()-started<120000){window.setTimeout(ask,5000);return true}
+    if(Date.now()-started<120000){plan(5000);return true}
+    plan(60000);
     return false;
   };
   var ask=function(){
@@ -117,11 +121,13 @@
       return r.json();
     }).then(function(b){
       if(b.status==='missing'){show('notFound');return}
+      told=b.status==='paid'||b.status==='cancelled';
       if(b.status==='paid'){
         [].slice.call(document.querySelectorAll('.ord-hint')).forEach(function(node){node.textContent=String(b.hint||'')});
         if(b.mailed){
           show('paid');
           try{window.sessionStorage.removeItem('eshario_order')}catch(err){}
+          plan(60000);
           return;
         }
         show('late');
@@ -129,9 +135,10 @@
         return;
       }
       if(b.status==='refunded'){show('refunded');return}
-      if(b.status==='cancelled'){show('failed');return}
+      if(b.status==='cancelled'){show('failed');plan(60000);return}
       if(again())show('wait');else show('slow');
     },function(){
+      if(told){plan(60000);return}
       if(again())show('offline');else show('slow');
     });
   };

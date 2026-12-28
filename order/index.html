@@ -29,8 +29,8 @@
 <p class="ord-no" id="ord-no" hidden>Заказ <b id="ord-id"></b></p>
 <p class="pw-msg say-calm" id="ord-wait" hidden>Ждём подтверждения оплаты от платёжного партнёра. Обычно это меньше минуты.</p>
 <p class="pw-msg say-calm" id="ord-slow" hidden>Подтверждение ещё не пришло. Если деньги списались, доступ придёт письмом, как только партнёр подтвердит оплату. Письма нет через час: напишите в поддержку с номером заказа.</p>
-<div class="pw-done" id="ord-paid" hidden><p class="pw-ok"><b>Оплата принята.</b> Письмо отправлено на <b class="ord-hint"></b>. Если его нет во входящих, загляните в «Спам».</p><p class="note">Дальше: поставьте расширение и войдите по почте и паролю из письма. <a href="../install/">Установить</a></p></div>
-<div class="pw-done" id="ord-late" hidden><p class="pw-ok"><b>Оплата принята.</b> Письмо задерживается. Если его нет через 10 минут, напишите в поддержку с номером заказа.</p><p class="note">Дальше: поставьте расширение и войдите по почте и паролю из письма. <a href="../install/">Установить</a></p></div>
+<div class="pw-done" id="ord-paid" hidden><p class="pw-ok"><b>Оплата принята.</b> Письмо отправлено на <b class="ord-hint"></b>. Если его нет во входящих, загляните в «Спам».</p><p class="note">Дальше: поставьте расширение и войдите почтой и паролем ESHArio, который зададите по ссылке из письма. <a href="../install/">Установить</a></p></div>
+<div class="pw-done" id="ord-late" hidden><p class="pw-ok"><b>Оплата принята.</b> Письмо задерживается. Если его нет через 10 минут, напишите в поддержку с номером заказа.</p><p class="note">Дальше: поставьте расширение и войдите почтой и паролем ESHArio, который зададите по ссылке из письма. <a href="../install/">Установить</a></p></div>
 <div id="ord-failed" hidden><p class="pw-msg">Оплата не прошла. Деньги не списаны, можно попробовать снова.</p><p class="cta"><a class="btn btn-main" href="../buy/">Вернуться к покупке</a></p></div>
 <p class="pw-msg say-calm" id="ord-refunded" hidden>По этому заказу оформлен возврат.</p>
 <div class="pw-done" id="ord-landing" hidden><p class="pw-ok"><b>Спасибо!</b> Если оплата прошла, письмо с доступом уже идёт на вашу почту. Не пришло за 10 минут? Напишите в поддержку: <a href="mailto:support@eshario.com">support@eshario.com</a></p></div>
@@ -106,8 +106,12 @@
   document.getElementById('ord-id').textContent=id;
   document.getElementById('ord-no').hidden=false;
   var started=Date.now();
+  var timer=0;
+  var told=false;
+  var plan=function(ms){window.clearTimeout(timer);timer=window.setTimeout(ask,ms)};
   var again=function(){
-    if(Date.now()-started<120000){window.setTimeout(ask,5000);return true}
+    if(Date.now()-started<120000){plan(5000);return true}
+    plan(60000);
     return false;
   };
   var ask=function(){
@@ -117,11 +121,13 @@
       return r.json();
     }).then(function(b){
       if(b.status==='missing'){show('notFound');return}
+      told=b.status==='paid'||b.status==='cancelled';
       if(b.status==='paid'){
         [].slice.call(document.querySelectorAll('.ord-hint')).forEach(function(node){node.textContent=String(b.hint||'')});
         if(b.mailed){
           show('paid');
           try{window.sessionStorage.removeItem('eshario_order')}catch(err){}
+          plan(60000);
           return;
         }
         show('late');
@@ -129,9 +135,10 @@
         return;
       }
       if(b.status==='refunded'){show('refunded');return}
-      if(b.status==='cancelled'){show('failed');return}
+      if(b.status==='cancelled'){show('failed');plan(60000);return}
       if(again())show('wait');else show('slow');
     },function(){
+      if(told){plan(60000);return}
       if(again())show('offline');else show('slow');
     });
   };

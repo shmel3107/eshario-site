@@ -474,6 +474,12 @@
         window.location.assign(link);
         return;
       }
+      if(retryOf&&res.status===409&&b.reason==='already-paid'&&/^ord_[A-Za-z0-9_-]+$/.test(String(b.orderId||''))){
+        keep(b.orderId);
+        say('');
+        window.location.assign(window.location.origin+(form.getAttribute('data-lang')==='en'?'/en':'')+'/order/?id='+encodeURIComponent(b.orderId));
+        return;
+      }
       if(base){say('moveFail');free();return}
       if(res.status===401&&cab){cab='';fromCabinet(false);showTo('');say('emailBad');email.focus();free();return}
       if(res.status===422||(res.status===409&&b.reason==='promo-exhausted')){dropPromo();say(res.status===409?'promoGone':'promoUnknown')}
