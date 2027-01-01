@@ -1,0 +1,15 @@
+{
+  "version": "2.12.5",
+  "commit": "e01edbde9a6fdf13d76f1caafdab12be62a56ba2",
+  "builtAt": "2027-01-01T16:47:57Z",
+  "bytes": 230015,
+  "sha256": "411a1c33af035da7d159f89c6ae933c5e25ff76937c6a2f927ed33db31f0af72",
+  "minLoader": "2.2.0",
+  "paid": {
+    "file": "page-paid-5cd6ed26cef8cc1b.bin",
+    "sha256": "5cd6ed26cef8cc1b0a109162891ba55d5166e0b9d79d25778b2dfa96324c1ba3",
+    "bytes": 3601543
+  },
+  "keyDoor": 1,
+  "kind": "pc"
+}
