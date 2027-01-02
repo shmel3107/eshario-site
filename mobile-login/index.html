@@ -12,6 +12,14 @@
   Слова из окна аккаунта ПК (src/_locales, ключи account*), новых нет.
   На стенде раздаётся с компьютера брата; боевую страницу кладёт вкладка
   владельца (SITE-MOBILE-LOGIN-1).
+  ЯЗЫК начало
+  ДОПИСКА PHLOGIN1 (02.01.2027, письмо 0037 линии телефона): страница на двух
+  языках. Русские слова лежат в тексте, английские рядом в `data-en`, выбирает
+  скрипт между метками ЯЗЫК тем же правилом, что ESHArio (`src/i18n/detect.js`).
+  Он стоит раньше скрипта LPW1: тот один раз при загрузке читает `lang` корня.
+  Переводчик браузера меняет `lang` позже, и красная строка языка не теряет.
+  Сцена `tests/mobile-login-lang.test.mjs`.
+  ЯЗЫК конец
   LPW1 начало
   ДОПИСКА LOGIN-PASSWORD-WORD-1 (24.10, F269): строки «своего скрипта нет» и
   «новых слов нет» выше больше не правда. Короткая попытка пишет под паролем
@@ -81,25 +89,47 @@
 </head>
 <body>
 <main>
-  <h1><img src="data:image/png;base64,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" alt="">Аккаунт ESHArio</h1>
+  <h1><img src="data:image/png;base64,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" alt=""><span data-en="ESHArio account">Аккаунт ESHArio</span></h1>
   <form id="login" autocomplete="on" hidden>
-    <label><span>Почта</span><input id="email" type="email" autocomplete="username" required></label>
-    <label><span>Пароль</span><input id="password" type="password" autocomplete="current-password" minlength="12" required></label>
+    <label><span data-en="Email">Почта</span><input id="email" type="email" autocomplete="username" required></label>
+    <label><span data-en="Password">Пароль</span><input id="password" type="password" autocomplete="current-password" minlength="12" required></label>
     <!-- LPW1 начало -->
     <p class="pw-short" id="password-short" role="alert" hidden></p>
     <!-- LPW1 конец -->
-    <button id="login-submit" type="submit">Войти</button>
+    <button id="login-submit" type="submit" data-en="Sign in">Войти</button>
   </form>
   <p data-word="wait">…</p>
-  <p data-word="signed-out" hidden>Бесплатно. Вы не вошли.</p>
-  <p data-word="free" hidden>Бесплатно. Аккаунт $ACCOUNT$</p>
-  <p data-word="premium" hidden>Премиум до $DATE$. Аккаунт $ACCOUNT$</p>
-  <p data-word="network" hidden>Нет сети. Премиум остаётся таким, каким сохранён.</p>
-  <p data-word="error" hidden>Не получилось. Премиум остаётся закрытым.</p>
+  <p data-word="signed-out" hidden data-en="No paid access. You are not signed in.">Платного доступа нет. Вы не вошли.</p>
+  <p data-word="free" hidden data-en="No paid access. Account $ACCOUNT$">Платного доступа нет. Аккаунт $ACCOUNT$</p>
+  <p data-word="premium" hidden data-en="Premium until $DATE$. Account $ACCOUNT$">Премиум до $DATE$. Аккаунт $ACCOUNT$</p>
+  <p data-word="network" hidden data-en="No connection. Premium stays as it was saved.">Нет сети. Премиум остаётся таким, каким сохранён.</p>
+  <p data-word="error" hidden data-en="Something went wrong. Premium access remains locked.">Не получилось. Премиум остаётся закрытым.</p>
   <section id="signed" hidden>
-    <button id="logout" type="button" data-ask="Выйти из аккаунта ESHArio?">Выйти</button>
+    <button id="logout" type="button" data-ask="Выйти из аккаунта ESHArio?" data-ask-en="Sign out of your ESHArio account?" data-en="Sign out">Выйти</button>
   </section>
 </main>
+<!-- ЯЗЫК начало -->
+<script>
+// Язык страницы решён тем же правилом, что язык ESHArio (`src/i18n/detect.js`, сцена-близнец `mobile-login-lang.test.mjs`):
+// русский в языках телефона, потом пояс из списка, иначе английский. Русские слова лежат в тексте, английские рядом, в `data-en`.
+// Полей, сети и памяти скрипт не трогает, выполняется до юзерскрипта.
+(function(){var zones=['Europe/Kaliningrad','Europe/Moscow','Europe/Kirov','Europe/Volgograd','Europe/Astrakhan','Europe/Saratov','Europe/Ulyanovsk',
+'Europe/Samara','Asia/Yekaterinburg','Asia/Omsk','Asia/Novosibirsk','Asia/Barnaul','Asia/Tomsk','Asia/Novokuznetsk',
+'Asia/Krasnoyarsk','Asia/Irkutsk','Asia/Chita','Asia/Yakutsk','Asia/Khandyga','Asia/Vladivostok','Asia/Ust-Nera','Asia/Magadan',
+'Asia/Sakhalin','Asia/Srednekolymsk','Asia/Kamchatka','Asia/Anadyr','Europe/Minsk','Asia/Almaty','Asia/Aqtau','Asia/Aqtobe',
+'Asia/Atyrau','Asia/Oral','Asia/Qostanay','Asia/Qyzylorda','Asia/Bishkek','Asia/Samarkand','Asia/Tashkent','Asia/Dushanbe',
+'Asia/Yerevan','Asia/Tbilisi'];
+var list=navigator.languages||[navigator.language],zone='',ru=false;
+for(var i=0;i<list.length;i+=1)if(String(list[i]).toLowerCase().split('-')[0]==='ru')ru=true;
+try{zone=new Intl.DateTimeFormat().resolvedOptions().timeZone}catch(err){}
+if(ru||zones.indexOf(zone)>=0)return;
+document.documentElement.lang='en';
+document.title='ESHArio account';
+Array.prototype.forEach.call(document.querySelectorAll('[data-en]'),function(node){node.textContent=node.getAttribute('data-en');
+['ask','back'].forEach(function(name){var said=node.getAttribute('data-'+name+'-en');
+if(said!==null)node.setAttribute('data-'+name,said)})})})();
+</script>
+<!-- ЯЗЫК конец -->
 <!-- LPW1 начало -->
 <script>
 // Короткий пароль не уходит юзерскрипту и не молчит: пузырь браузера погашен,
@@ -109,11 +139,12 @@
 (function(){var form=document.getElementById('login'),password=document.getElementById('password'),word=document.getElementById('password-short');
 if(!form||!password||!word)return;
 var need=password.minLength>0?password.minLength:12;
+var en=document.documentElement.lang==='en';
 var tail=' Это пароль из письма ESHArio, не пароль EA.';
 function signs(n){var a=n%10,b=n%100;return a===1&&b!==11?'знак':a>=2&&a<=4&&(b<12||b>14)?'знака':'знаков'}
 function short(){return password.value.length<need}
 function say(){var n=password.value.length;
-word.textContent=(n===0?'Введите пароль ESHArio, в нём не меньше '+need+' '+signs(need)+'.':'В пароле '+n+' '+signs(n)+', а нужно не меньше '+need+'.')+tail;
+word.textContent=en?(n===0?'Enter your ESHArio password. It has at least '+need+' characters.':'This password has '+n+(n===1?' character':' characters')+', but it needs at least '+need+'.')+' This is the password from the ESHArio email, not your EA password.':(n===0?'Введите пароль ESHArio, в нём не меньше '+need+' '+signs(need)+'.':'В пароле '+n+' '+signs(n)+', а нужно не меньше '+need+'.')+tail;
 word.hidden=false;
 try{password.focus()}catch(err){}}
 password.addEventListener('invalid',function(event){event.preventDefault();say()});

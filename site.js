@@ -249,7 +249,8 @@
       var usdSum=usdText(usdOf(on,p)+(sp>0?Number(document.body.getAttribute('data-scan-usd'))||0:0));
       [].slice.call(document.querySelectorAll('[data-way-sum]')).forEach(function(n){n.textContent=n.getAttribute('data-way-sum')==='usd'?usdSum:rubSum});
       var scanLine=k.querySelector('.k-scanline'),scanText=k.querySelector('[data-k-scan]'),scanPromo=k.querySelector('.k-scan-promo');
-      if(scanLine){scanLine.hidden=!(sp>0);if(scanText)scanText.textContent=document.body.getAttribute('data-scan-label')||''}
+      var scanNone=sp>0?'':document.body.getAttribute('data-scan-none')||'';
+      if(scanLine){scanLine.hidden=!(sp>0||scanNone);if(scanText)scanText.textContent=sp>0?document.body.getAttribute('data-scan-label')||'':scanNone}
       if(scanPromo)scanPromo.hidden=!(sp>0&&p);
       if(tag){tag.textContent=p?k.getAttribute(promoState.friend?'data-tag-friend':'data-tag')+' '+String(promoState.code).toUpperCase():'';tag.hidden=!p}
       var msg=on.getAttribute('data-msg');
